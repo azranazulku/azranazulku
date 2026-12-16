@@ -12,11 +12,11 @@ and I build the software around that work: field tools, data pipelines and ML mo
 
 ### Featured project
 
-**[RF Coverage Survey](https://github.com/azranazulku/rf-coverage-project)**: a low-cost Wi-Fi coverage
+**[RF Coverage Survey](https://github.com/azranazulku/rf-coverage-project)**: a low cost wifi coverage
 mapping system on a Raspberry Pi 4 with a u-blox GPS, controlled from a phone app. It records signal
 strength and position once per second, shows coverage live on a map and asks whether machine learning
 really beats classical propagation models when it is tested fairly: four ML regressors against a
-fitted log-distance model, Okumura-Hata, COST-231 Hata and free-space loss, under random and spatial
+fitted log distance model, Okumura-Hata, COST-231 Hata and free space loss, under random and spatial
 cross-validation, with learning curves and a measured noise floor.
 `Python` `scikit-learn` `Flask` `Raspberry Pi` `GPS/NMEA` `CI security scanning`
 
