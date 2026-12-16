@@ -18,7 +18,7 @@ strength and position once per second, shows coverage live on a map and asks whe
 really beats classical propagation models when it is tested fairly: four ML regressors against a
 fitted log distance model, Okumura-Hata, COST-231 Hata and free space loss, under random and spatial
 cross-validation, with learning curves and a measured noise floor.
-`Python` `scikit-learn` `Flask` `Raspberry Pi` `GPS/NMEA` `CI security scanning`
+`Python` `scikit-learn` `Flask` `Raspberry Pi` `GPS/NMEA` `RF`
 
 ### Other work
 
