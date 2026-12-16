@@ -1,4 +1,4 @@
-## Hi, I'm Azra Naz Ülkü
+## Hi, I'm Azra (or maybe you know me as cleopatra!)
 
 Computer Engineer working where **wireless networks meet software and machine learning**.
 I have planned and commissioned microwave radio links and analysed 4G/5G coverage at Nokia,
