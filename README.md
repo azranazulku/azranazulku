@@ -1,6 +1,6 @@
 ## Hi, I'm Azra (or maybe you know me as cleopatra!)
 
-Computer Engineer working where **wireless networks meet software and machine learning**.
+One curious computer engineer working where **wireless networks meet software and machine learning**.
 I have planned and commissioned microwave radio links and analysed 4G/5G coverage at Nokia,
 and I build the software around that work: field tools, data pipelines and ML models.
 
