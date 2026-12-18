@@ -1,4 +1,3 @@
-[README-2.md](https://github.com/user-attachments/files/36565040/README-2.md)
 ## Hi, I'm Azra (or maybe you know me as cleopatra!)
 
 One curious computer engineer working where **networks, systems and software** meet.
